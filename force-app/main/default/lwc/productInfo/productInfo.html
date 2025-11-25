@@ -35,7 +35,7 @@
                     <lightning-layout multiple-rows="true" class="slds-m-top_medium">
                         <template for:each={productInfoList} for:item="info">
                             <lightning-layout-item key={info.attributeName} size="12" class="slds-m-bottom_x-small">
-                                <lightning-formatted-text value={info.attributeName}></lightning-formatted-text>
+                                <lightning-formatted-text value={info.attributeName}></lightning-formatted-text>&nbsp;:
                                 <span class="slds-m-left_x-small">
                                     <lightning-formatted-text value={info.attributeValue}></lightning-formatted-text>
                                 </span>

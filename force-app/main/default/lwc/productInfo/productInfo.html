@@ -1,0 +1,65 @@
+<template>
+    <!-- Success state: display customer's product information -->
+    <template if:true={customerProductInfoWrapper}>
+        <lightning-card title={label.PRODUCT_INFO_CARD_TITLE} icon-name="standard:product">
+            <div class="slds-p-around_medium">
+
+                <!-- Product on one line -->
+             <lightning-layout horizontal-align="spread" multiple-rows class="slds-m-bottom_medium">
+                    <!-- Product -->
+                    <lightning-layout-item size="6">
+                        <div class="slds-m-bottom_small">
+                            <span class="slds-text-title_bold">
+                                <lightning-formatted-text value={label.PRODUCT_LABEL}></lightning-formatted-text>
+                            </span>
+                            <span class="slds-m-left_x-small">
+                                <lightning-formatted-text value={customerProductInfoWrapper.product}></lightning-formatted-text>
+                            </span>
+                        </div>
+                    </lightning-layout-item>
+
+                    <!-- Country -->
+                    <lightning-layout-item size="6">
+                        <div class="slds-m-bottom_small">
+                            <span class="slds-text-title_bold">
+                                <lightning-formatted-text value={label.COUNTRY_LABEL}></lightning-formatted-text>
+                            </span>
+                            <span class="slds-m-left_x-small">
+                                <lightning-formatted-text value={customerProductInfoWrapper.countryCode}></lightning-formatted-text>
+                            </span>
+                        </div>
+                    </lightning-layout-item>
+                </lightning-layout>
+                <!-- Product Attributes -->
+                <template if:true={hasProductInfo}>
+                    <lightning-layout multiple-rows="true" class="slds-m-top_medium">
+                        <template for:each={productInfoList} for:item="info">
+                            <lightning-layout-item key={info.attributeName} size="12" class="slds-m-bottom_x-small">
+                                <lightning-formatted-text value={info.attributeName}></lightning-formatted-text>
+                                <span class="slds-m-left_x-small">
+                                    <lightning-formatted-text value={info.attributeValue}></lightning-formatted-text>
+                                </span>
+                            </lightning-layout-item>
+                        </template>
+                    </lightning-layout>
+                </template>
+
+                <!-- Message when no product attributes are available -->
+                <template if:false={hasProductInfo}>
+                    <lightning-formatted-text value={label.PRODUCT_INFO_NO_DATA} 
+                        class="slds-text-color_weak slds-m-top_medium"></lightning-formatted-text>
+                </template>
+
+            </div>
+        </lightning-card>
+    </template>
+
+    <!-- Error state: when product info cannot be retrieved -->
+    <template if:true={error}>
+        <lightning-card title={label.PRODUCT_INFO_ERROR_TITLE} icon-name="utility:error">
+            <div class="slds-p-around_medium">
+                <lightning-formatted-text value={label.PRODUCT_INFO_LOAD_ERROR} class="slds-text-color_error"></lightning-formatted-text>
+            </div>
+        </lightning-card>
+    </template>
+</template>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>BookSiteEndPointUrl</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>BookSiteEndPointUrl</shortDescription>
+        <value>https://eoheai3ashoyzos.m.pipedream.net</value>
+    </labels>
+    <labels>
+        <fullName>ContactInfoAPI_MissingUuidMessage</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>ContactInfoAPI_MissingUuidMessage</shortDescription>
+        <value>Missing uuid parameter</value>
+    </labels>
+    <labels>
+        <fullName>ContactInfoAPI_NoContactFoundMessage</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>ContactInfoAPI_NoContactFoundMessage</shortDescription>
+        <value>No contact found for the provided uuid</value>
+    </labels>
+    <labels>
+        <fullName>InternalServerErrorMessage</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>InternalServerErrorMessage</shortDescription>
+        <value>Internal server error</value>
+    </labels>
+    <labels>
+        <fullName>ProductInfo_CardTitle</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>ProductInfo_CardTitle</shortDescription>
+        <value>Customer&apos;s Product Information</value>
+    </labels>
+    <labels>
+        <fullName>ProductInfo_CountryLabel</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>ProductInfo_CountryLabel</shortDescription>
+        <value>Home Country :</value>
+    </labels>
+    <labels>
+        <fullName>ProductInfo_EmptyStateMessage</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>ProductInfo_EmptyStateMessage</shortDescription>
+        <value>No product information found for this product/country.</value>
+    </labels>
+    <labels>
+        <fullName>ProductInfo_Error</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>ProductInfo_Error</shortDescription>
+        <value>Error loading product information.</value>
+    </labels>
+    <labels>
+        <fullName>ProductInfo_ErrorTitle</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>ProductInfo_ErrorTitle</shortDescription>
+        <value>Product Information – Error</value>
+    </labels>
+    <labels>
+        <fullName>ProductInfo_ProductLabel</fullName>
+        <language>en_US</language>
+        <protected>true</protected>
+        <shortDescription>ProductInfo_ProductLabel</shortDescription>
+        <value>Product :</value>
+    </labels>
+</CustomLabels>

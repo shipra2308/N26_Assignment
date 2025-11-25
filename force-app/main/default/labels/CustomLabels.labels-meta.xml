@@ -1,13 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
     <labels>
-        <fullName>BookSiteEndPointUrl</fullName>
-        <language>en_US</language>
-        <protected>true</protected>
-        <shortDescription>BookSiteEndPointUrl</shortDescription>
-        <value>https://eoheai3ashoyzos.m.pipedream.net</value>
-    </labels>
-    <labels>
         <fullName>ContactInfoAPI_MissingUuidMessage</fullName>
         <language>en_US</language>
         <protected>true</protected>

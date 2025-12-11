@@ -7,7 +7,7 @@
      *   - Wraps the Contact and product details into a DTO
      *   - Returns structured JSON responses for both success and error conditions
      *
-     * This service runs *with sharing*, honoring organization-wide and profile-based
+     * This service runs *with sharing*, honoring organization-wide and record-based
      * access permissions.
      */
     @RestResource(urlMapping='/contact')
